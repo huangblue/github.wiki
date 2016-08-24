@@ -1,3 +1,5 @@
+pro-git第二章中出现的命令：
+
 1 git init 
   p43
   功能：将当前目录变成本地仓库，会建立一个.git子目录
@@ -103,8 +105,72 @@
    git checkout -- b.txt
    文件名前的空格是必须的。
 
+   git checkout -b [branchname] [tagname]
+   创建一个新的分支，注意参数-b，是branch意思
+   例：git checkout -b version2 v2.0.0
 
+12 git remote
+   p69
    
+   可以加参数 -v
+
+13 remote add <shortname> <url>
+   p70
+
+14 git fetch [remote-name]
+   p71
+
+   例：git fetch origin
+   只取数据到本地数据库,不融合
+
+15 git pull
+   p71
+
+   取数据并融合
+
+16 push [remote-name][branch-name]
+   p72
+   
+   上推到远程仓库
+   可以连同标签一起
+
+   例：git push origin v1.5 一个标签
+       git push origin --tags 所有标签
+
+
+17 git remote rename <旧名> <新名> 
+   p73
+   把远程库改名（只是在本地的名）
+
+18 git remote rm <名字>
+   p74
+
+  移删除远程仓库
+
+19 git tag
+   p74
+
+   列出标签。可以加参数-l，后面跟一个字符串
+   例：$ git tag -l "v1.8.5*"
+
+   加参数-a是创建标签，而加-m是压制编辑器（否则弹出编辑器）
+   
+   例：$ git tag -a v1.4 -m "my version 1.4"
+
+   建立轻量标签，git tag <标签名字>，不加任何其它参数
+
+   后补标签： git tag -a v1.2 9fceb02 
+   最后是部分校验和
+
+
+20 git config --global alias.<别名> <字符串>
+   例：
+   git config --global alias.unstage 'reset HEAD --'
+   以后：
+   git unstage fileA
+   相当于：
+   git reset HEAD -- fileA
+
 
 
 
