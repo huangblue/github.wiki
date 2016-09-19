@@ -19,7 +19,7 @@ markdown是一种GitHub支持的语法在标准markdown语法的基础上做了�
 
   
 
-5 换行用<br>
+5 换行用<>里面写上br<br>
 
 
 6 链接可直接写<br>
@@ -46,7 +46,7 @@ markdown是一种GitHub支持的语法在标准markdown语法的基础上做了�
    >>>>>满二叉树  <br>
 
 11 插入图片<br>
-   ![字符串](http://www.baidu.com/img/bdlogo.gif)<br>
+   ![字符串](图片网址)<br>
 
    []里面的字符串，在无法显示图片时显示，可以不要<br>
    ()里面是图片的链接。<br>
